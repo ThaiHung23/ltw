@@ -1,4 +1,4 @@
-import { Container, Row, Col, } from 'react-bootstrap'
+import { Container, Row, Col } from 'react-bootstrap'
 import { NavLink } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import axios from 'axios';
@@ -27,7 +27,8 @@ function Footer() {
                 <Col xs={12} md={4} className='d-flex flex-column'>
                     <h4 className='fw-bold mb-3'>Hỗ trợ</h4>
                     <NavLink to='/vanchuyen' className='text-dark text-decoration-none mb-2'>Vận chuyển</NavLink>
-                    <NavLink to='/giaodich' className='text-dark text-decoration-none'>Giao dịch</NavLink>
+                    <NavLink to='/giaodich' className='text-dark text-decoration-none mb-2'>Giao dịch</NavLink>
+                    <NavLink to='/login' className='text-dark text-decoration-none fw-bold text-primary'>🔐 Admin Login</NavLink>
                 </Col>
             </Row>
         </Container>
